@@ -1,0 +1,8 @@
+data/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+results/metrics_quick.csv
+results/run_log.txt

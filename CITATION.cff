@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Conformal prediction for medical image classifiers under input tampering"
+authors:
+  - family-names: Fatima
+    given-names: Syeda Alishba
+    orcid: "https://orcid.org/0009-0007-7901-3224"
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/AlishbaFatima12/conformal-under-attack-medmnist"

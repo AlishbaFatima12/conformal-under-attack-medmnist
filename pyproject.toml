@@ -1,0 +1,11 @@
+[project]
+name = "conformal-under-attack-medmnist"
+version = "0.1.0"
+description = "Does conformal prediction still protect patients when medical images are tampered with?"
+authors = [{ name = "Syeda Alishba Fatima" }]
+license = { text = "MIT" }
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
